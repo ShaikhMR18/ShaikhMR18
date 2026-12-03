@@ -36,6 +36,7 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Redux](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
 ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
@@ -76,14 +77,16 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 
 ### 💼 Experience Highlights
 
-**Frontend Developer** · Intechfy Solutions Pvt. Ltd. · *June 2023 – Present*
+**Frontend Developer** · Intechfy Solutions Pvt. Ltd. · *July 2023 – Present*
 
 *Frontend*
-- Built and maintained a shared library of 20+ reusable React.js/Next.js components, cutting new-feature dev time by ~25–30%, with responsive, WCAG-compliant UIs in Tailwind CSS and Material UI
-- Migrated key routes to Next.js App Router with SSR, improving initial page load and Core Web Vitals
-- Architected global state management with Redux Toolkit and Context API across a 3–5 developer team, cutting unnecessary re-renders in deeply nested components
+- Built and maintained a shared library of 20+ reusable React.js and Next.js components, reducing new-feature development time by ~25–30% across the product
+- Migrated key product routes to the Next.js App Router with server-side rendering (SSR), improving initial page load performance and Core Web Vitals
+- Delivered responsive, WCAG-compliant user interfaces with Tailwind CSS and Material UI for a consistent user experience
+- Designed global state management with Redux Toolkit and Context API, significantly decreasing unnecessary re-renders
+- Integrated REST APIs with Axios and TanStack Query; built validated forms with React Hook Form and Zod for improved data handling
 - Built a digital banking web portal (React.js, Next.js, TypeScript) for secure customer transactions and account management, integrating financial REST APIs
-- Ensured WCAG compliance on fintech UIs with automated testing using Jest and Playwright
+- Wrote automated tests with Jest and Playwright and participated in Agile/Scrum ceremonies to ensure high-quality deliverables
 - Built data-driven dashboards and visualizations with Chart.js
 
 *Python & Backend*
