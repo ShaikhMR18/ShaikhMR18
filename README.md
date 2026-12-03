@@ -9,7 +9,7 @@
 
 ### 🚀 About Me
 
-Frontend Developer with 4+ years of experience building responsive, accessible, high-performance web applications across healthcare, industrial, and recruitment platforms. My core strength is **React.js, Next.js and TypeScript**, with state management in **Redux Toolkit and Context API**, and polished UIs in **Tailwind CSS and Material UI**.
+Frontend Developer with 4 years of experience building responsive, accessible, high-performance web applications across healthcare, industrial, and recruitment platforms. My core strength is **React.js, Next.js and TypeScript**, with state management in **Redux Toolkit and Context API**, and polished UIs in **Tailwind CSS and Material UI**.
 
 What sets me apart is my **Python and backend knowledge**: I've built REST APIs with **FastAPI, Pydantic and PostgreSQL**, so I understand both sides of the contract. I design cleaner API integrations, collaborate smoothly with backend teams, and can ship a feature end to end when needed.
 
@@ -17,7 +17,7 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 
 - 🎨 Frontend focus: component architecture, performance, accessibility and data visualization
 - 🐍 Python knowledge: FastAPI, SQLAlchemy, JWT auth, RBAC and API design
-- 🏢 Software Engineer (Python & React) at **Intechfy Solutions Pvt. Ltd.** (Bangalore, Remote)
+- 🏢 Frontend Developer at **Intechfy Solutions Pvt. Ltd.** (Bangalore, Remote)
 - 🎓 M.Sc. Computer Science — Swami Ramanand Teerth Marathwada University
 - 📍 Mumbai, India
 - ⚡ **Immediate joiner**, open to full-time Frontend / React / Next.js roles
@@ -75,7 +75,7 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 
 ### 💼 Experience Highlights
 
-**Software Engineer (Python & React)** · Intechfy Solutions Pvt. Ltd. · *July 2023 – July 2026*
+**Frontend Developer** · Intechfy Solutions Pvt. Ltd. · *June 2023 – Present*
 
 *Frontend*
 - Built and maintained a shared library of 20+ reusable React.js/Next.js components, cutting new-feature dev time by ~25–30%, with responsive, WCAG-compliant UIs in Tailwind CSS and Material UI
@@ -101,7 +101,7 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 
 | Project | Description | Tech |
 |---|---|---|
-| **FIP — Pediatric Doctor Collaboration Platform** | Role-based collaboration platform for pediatric care teams: React UI with Chart.js data visualizations, backed by FastAPI REST APIs, database layer and access control I also built | React.js, Redux Toolkit, Chart.js, Python, FastAPI, PostgreSQL, JWT, RBAC |
+| **FIP — Digital Banking Web Portal** | • Developed a digital banking web portal for secure customer transactions<br>• Built a unified platform enabling account management and financial transactions<br>• Utilized React.js, Next.js and TypeScript for front-end development<br>• Ensured WCAG compliance with automated testing using Jest and Playwright<br>• Integrated various financial REST APIs for a seamless user experience | React.js, Next.js, TypeScript, Jest, Playwright, WCAG, REST APIs |
 | **Blending Advisor** | Metal concentrate management platform with interactive data visualization and automated Excel report generation via Python integration | React.js, REST APIs, Python Integration |
 | **EDJOBSTER** | Job portal platform with role-based access and a responsive, state-managed UI | React.js, Redux, REST APIs, RBAC |
 | **Test Management System** | Admin dashboard to create, manage, and track tests — protected routes, dynamic tables, question builder, schema-validated forms | React 19, TypeScript, Redux Toolkit, Tailwind CSS, React Hook Form, Zod, JWT |
