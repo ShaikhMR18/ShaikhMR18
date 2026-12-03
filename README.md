@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mazhar Shaikh</h1>
-<h3 align="center">Frontend Developer — React.js | Next.js | TypeScript | with Python (FastAPI) Backend Knowledge</h3>
+<h3 align="center">Frontend Developer — React.js | Next.js | TypeScript | Banking & Fintech | Python (FastAPI) Backend Knowledge</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ShaikhMR18&label=Profile%20Views&color=0e75b6&style=flat" alt="ShaikhMR18" />
@@ -9,12 +9,13 @@
 
 ### 🚀 About Me
 
-Frontend Developer with 4 years of experience building responsive, accessible, high-performance web applications across healthcare, industrial, and recruitment platforms. My core strength is **React.js, Next.js and TypeScript**, with state management in **Redux Toolkit and Context API**, and polished UIs in **Tailwind CSS and Material UI**.
+Frontend Developer with 4+ years of experience building responsive, accessible, high-performance web applications across **banking and fintech**, healthcare, industrial, and recruitment platforms. My core strength is **React.js, Next.js and TypeScript**, with state management in **Redux Toolkit and Context API**, and polished UIs in **Tailwind CSS and Material UI**.
 
 What sets me apart is my **Python and backend knowledge**: I've built REST APIs with **FastAPI, Pydantic and PostgreSQL**, so I understand both sides of the contract. I design cleaner API integrations, collaborate smoothly with backend teams, and can ship a feature end to end when needed.
 
-I work effectively in remote Agile/Scrum teams and directly with client stakeholders, and I've led frontend delivery on 3 enterprise products, including a role-based collaboration platform and a data-visualization tool for an Aditya Birla Group client.
+I work effectively in remote Agile/Scrum teams and directly with client stakeholders, and I've led frontend delivery on 3 enterprise products, including a digital banking web portal and a data-visualization tool for an Aditya Birla Group client.
 
+- 🏦 Domain experience: banking & fintech: secure customer transactions, account management and financial REST API integrations
 - 🎨 Frontend focus: component architecture, performance, accessibility and data visualization
 - 🐍 Python knowledge: FastAPI, SQLAlchemy, JWT auth, RBAC and API design
 - 🏢 Frontend Developer at **Intechfy Solutions Pvt. Ltd.** (Bangalore, Remote)
@@ -81,6 +82,8 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 - Built and maintained a shared library of 20+ reusable React.js/Next.js components, cutting new-feature dev time by ~25–30%, with responsive, WCAG-compliant UIs in Tailwind CSS and Material UI
 - Migrated key routes to Next.js App Router with SSR, improving initial page load and Core Web Vitals
 - Architected global state management with Redux Toolkit and Context API across a 3–5 developer team, cutting unnecessary re-renders in deeply nested components
+- Built a digital banking web portal (React.js, Next.js, TypeScript) for secure customer transactions and account management, integrating financial REST APIs
+- Ensured WCAG compliance on fintech UIs with automated testing using Jest and Playwright
 - Built data-driven dashboards and visualizations with Chart.js
 
 *Python & Backend*
