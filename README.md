@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mazhar Shaikh</h1>
-<h3 align="center">Frontend Developer — React.js | Next.js | TypeScript | Banking & Fintech | Python (FastAPI) Backend Knowledge</h3>
+<h3 align="center">Frontend Engineer — React.js | Next.js | TypeScript | Banking & FinTech | Node.js & Python (FastAPI) for API-Driven Workflows</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ShaikhMR18&label=Profile%20Views&color=0e75b6&style=flat" alt="ShaikhMR18" />
@@ -9,16 +9,18 @@
 
 ### 🚀 About Me
 
-Frontend Developer with 4+ years of experience building responsive, accessible, high-performance web applications across **banking and fintech**, healthcare, industrial, and recruitment platforms. My core strength is **React.js, Next.js and TypeScript**, with state management in **Redux Toolkit and Context API**, and polished UIs in **Tailwind CSS and Material UI**.
+Frontend Engineer with **5+ years of experience** shipping fast, accessible, production-grade web applications for **banking, FinTech and enterprise clients**. Deep expertise in **JavaScript (ES6+), React, Next.js and TypeScript**, backed by **Node.js and Python** for API-driven workflows.
+
+I build resilient data layers with **Redux Toolkit, TanStack Query, REST and GraphQL**, and secure, validated forms with **React Hook Form and Zod**. I'm committed to **WCAG-compliant** interfaces, measurable performance gains, and release confidence through **Jest, Playwright and CI/CD**.
 
 What sets me apart is my **Python and backend knowledge**: I've built REST APIs with **FastAPI, Pydantic and PostgreSQL**, so I understand both sides of the contract. I design cleaner API integrations, collaborate smoothly with backend teams, and can ship a feature end to end when needed.
 
-I work effectively in remote Agile/Scrum teams and directly with client stakeholders, and I've led frontend delivery on 3 enterprise products, including a digital banking web portal and a data-visualization tool for an Aditya Birla Group client.
+I thrive in remote and hybrid Agile/Scrum teams, translating client and business needs into scalable, user-centered solutions. I've led frontend delivery on 3 enterprise products, including a digital banking web portal and a data-visualization tool for an Aditya Birla Group client.
 
-- 🏦 Domain experience: banking & fintech: secure customer transactions, account management and financial REST API integrations
-- 🎨 Frontend focus: component architecture, performance, accessibility and data visualization
+- 🏦 Domain experience: banking & FinTech (secure customer transactions, account management, financial REST API integrations), enterprise dashboards and EdTech
+- 🎨 Frontend focus: component architecture, performance (SSR, Core Web Vitals), accessibility and data visualization
 - 🐍 Python knowledge: FastAPI, SQLAlchemy, JWT auth, RBAC and API design
-- 🏢 Frontend Developer at **Intechfy Solutions Pvt. Ltd.** (Bangalore, Remote)
+- 🏢 Software Engineer, Frontend at **Intechfy Solutions Pvt. Ltd.** (Bangalore, Remote)
 - 🎓 M.Sc. Computer Science — Swami Ramanand Teerth Marathwada University
 - 📍 Mumbai, India
 - ⚡ **Immediate joiner**, open to full-time Frontend / React / Next.js roles
@@ -38,6 +40,7 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 ![Redux](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 
@@ -48,8 +51,14 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Responsive Design](https://img.shields.io/badge/Responsive%20Design-4CAF50?style=for-the-badge)
 ![WCAG](https://img.shields.io/badge/WCAG%20Accessibility-005A9C?style=for-the-badge)
+
+**Data Visualization**
+
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=for-the-badge&logo=mapbox&logoColor=white)
 
 **Testing & Tooling**
 
@@ -77,7 +86,7 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 
 ### 💼 Experience Highlights
 
-**Frontend Developer** · Intechfy Solutions Pvt. Ltd. · *July 2023 – Present*
+**Software Engineer, Frontend** · Intechfy Solutions Pvt. Ltd. · *July 2023 – Present*
 
 *Frontend*
 - Built and maintained a shared library of 20+ reusable React.js and Next.js components, reducing new-feature development time by ~25–30% across the product
@@ -86,7 +95,8 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 - Designed global state management with Redux Toolkit and Context API, significantly decreasing unnecessary re-renders
 - Integrated REST APIs with Axios and TanStack Query; built validated forms with React Hook Form and Zod for improved data handling
 - Built a digital banking web portal (React.js, Next.js, TypeScript) for secure customer transactions and account management, integrating financial REST APIs
-- Wrote automated tests with Jest and Playwright and participated in Agile/Scrum ceremonies to ensure high-quality deliverables
+- Implemented secure sessions with JWT, OAuth and role-based access control (RBAC) across banking flows
+- Wrote automated tests with Jest and Playwright, ran them in CI/CD, and participated in code reviews and Agile/Scrum ceremonies to ensure high-quality deliverables
 - Built data-driven dashboards and visualizations with Chart.js
 
 *Python & Backend*
@@ -101,6 +111,12 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 - Optimized data-heavy dashboards with React.memo, useMemo and lazy loading, improving rendering responsiveness for large datasets
 - Implemented RBAC, integrated REST APIs and Python-based services, and communicated directly with client stakeholders
 
+**Frontend Developer** · Webwind Technology Pvt. Ltd., Pune · *Jul 2021 – Sep 2022*
+- Analyzed hiring-workflow requirements with stakeholders and translated Figma designs into reusable React.js UI components using Hooks and Context API
+- Implemented JWT-based authentication with role-based access for recruiters, candidates and admins, including validated multi-field forms
+- Integrated REST APIs for real-time job listings and application updates, working closely with designers and backend engineers
+- Wrote automated unit tests and reduced initial page load times through lazy loading
+
 ---
 
 ### 📌 Featured Work
@@ -109,7 +125,7 @@ I work effectively in remote Agile/Scrum teams and directly with client stakehol
 |---|---|---|
 | **FIP — Digital Banking Web Portal** | • Developed a digital banking web portal for secure customer transactions<br>• Built a unified platform enabling account management and financial transactions<br>• Utilized React.js, Next.js and TypeScript for front-end development<br>• Ensured WCAG compliance with automated testing using Jest and Playwright<br>• Integrated various financial REST APIs for a seamless user experience | React.js, Next.js, TypeScript, Jest, Playwright, WCAG, REST APIs |
 | **Blending Advisor** | Metal concentrate management platform with interactive data visualization and automated Excel report generation via Python integration | React.js, REST APIs, Python Integration |
-| **EDJOBSTER** | Job portal platform with role-based access and a responsive, state-managed UI | React.js, Redux, REST APIs, RBAC |
+| **EDJOBSTER** | Hiring dashboard and job portal for recruiters, candidates and admins, with JWT auth, role-based access, validated forms and a responsive, state-managed UI built from Figma designs | React.js, Hooks, Context API, REST APIs, JWT, RBAC |
 | **Test Management System** | Admin dashboard to create, manage, and track tests — protected routes, dynamic tables, question builder, schema-validated forms | React 19, TypeScript, Redux Toolkit, Tailwind CSS, React Hook Form, Zod, JWT |
 
 ### 🧪 Practice / Learning Repos
